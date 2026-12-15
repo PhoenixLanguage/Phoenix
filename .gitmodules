@@ -1,3 +1,6 @@
 [submodule "phoenix-core"]
 	path = phoenix-core
 	url = https://github.com/PhoenixLanguage/phoenix-core.git
+[submodule "phoenix-runner"]
+	path = phoenix-runner
+	url = https://github.com/PhoenixLanguage/phoenix-runner
