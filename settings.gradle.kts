@@ -1,5 +1,7 @@
 rootProject.name = "PhoenixLanguage"
 
 include(
-    "phoenix-core"
+    "phoenix-core",
+    "phoenix-runner",
+    "phoenix-gradle"
 )
