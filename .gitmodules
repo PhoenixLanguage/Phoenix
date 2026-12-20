@@ -1,12 +1,16 @@
 [submodule "phoenix-core"]
 	path = phoenix-core
 	url = https://github.com/PhoenixLanguage/phoenix-core.git
+	branch = main
 [submodule "phoenix-runner"]
 	path = phoenix-runner
 	url = https://github.com/PhoenixLanguage/phoenix-runner
+	branch = main
 [submodule "phoenix-gradle"]
 	path = phoenix-gradle
 	url = https://github.com/PhoenixLanguage/phoenix-gradle.git
+	branch = main
 [submodule "phoenix-tests"]
 	path = phoenix-tests
 	url = https://github.com/PhoenixLanguage/phoenix-tests.git
+	branch = main
