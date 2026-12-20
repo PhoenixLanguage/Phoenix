@@ -7,3 +7,6 @@
 [submodule "phoenix-gradle"]
 	path = phoenix-gradle
 	url = https://github.com/PhoenixLanguage/phoenix-gradle.git
+[submodule "phoenix-tests"]
+	path = phoenix-tests
+	url = https://github.com/PhoenixLanguage/phoenix-tests.git
